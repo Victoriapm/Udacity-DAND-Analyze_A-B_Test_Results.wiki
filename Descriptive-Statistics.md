@@ -49,6 +49,10 @@
 | Left-skewed        | Mean less than Median    | Grades as a percentage in many universities, Age of death, Asset price changes                                    |
 
 The mode of a distribution is essentially the tallest bar in a histogram. There may be multiple modes depending on the number of peaks in our histogram.
+[Real world examples of normally distributed quantities](https://www.quora.com/What-are-some-real-world-examples-of-normally-distributed-quantities)
+[Important Probability Distributions](https://personal.utdallas.edu/~scniu/OPRE-6301/documents/Important_Probability_Distributions.pdf)
+[Real life examples of distributions with negative skewness](https://stats.stackexchange.com/questions/89179/real-life-examples-of-distributions-with-negative-skewness)
+[Real life examples of common distributions](https://stats.stackexchange.com/questions/33776/real-life-examples-of-common-distributions)
 	
 - Outliers
 - Notation: Notation is a common language used to communicate mathematical ideas. 
