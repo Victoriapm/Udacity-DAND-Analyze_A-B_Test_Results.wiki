@@ -6,7 +6,7 @@ A metric is then chosen to measure the level of engagement from users in each gr
 
 If we fail to reject the null hypothesis, the results would suggest keeping the old version. If we reject the null hypothesis, the results would suggest launching the change. These tests can be used for a wide variety of changes, from large feature additions to small adjustments in color, to see what change maximizes your metric the most.
 
-**A/B testing also has its drawbacks. **
+**A/B testing Complications**
 - It can help you compare two options, but it can't tell you about an option you haven't considered. 
 - It can also produce bias results when tested on existing users, due to factors like change aversion and novelty effect.
      * Change Aversion: Existing users may give an unfair advantage to the old version, simply because they are unhappy with change, even if it’s ultimately for the better.
