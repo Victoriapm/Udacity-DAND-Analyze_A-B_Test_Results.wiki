@@ -21,4 +21,9 @@ If we fail to reject the null hypothesis, the results would suggest keeping the 
 
 **!! [The multiple comparisons problem](https://en.wikipedia.org/wiki/Multiple_comparisons_problem)** 
 The more metrics you evaluate, the more likely you are to observe significant differences just by chance
-- **[The Bonferroni correction](https://en.wikipedia.org/wiki/Bonferroni_correction):** The Bonferroni correction compensates for that increase by testing each individual hypothesis at a significance level of $\alpha$ / m, where $\alpha$ is the desired overall alpha level and m is the number of hypotheses
+- **[The Bonferroni correction](https://en.wikipedia.org/wiki/Bonferroni_correction):** The Bonferroni correction compensates for that increase by testing each individual hypothesis at a significance level of $\alpha$ / m, where $\alpha$ is the desired overall alpha level and m is the number of hypotheses. 
+
+Since the Bonferroni method is too conservative when we expect correlation among metrics, we can better approach this problem with more sophisticated methods
+- **[Closed testing procedure](https://en.wikipedia.org/wiki/Closed_testing_procedure)**
+- **[Boole-Bonferroni bound](https://en.wikipedia.org/wiki/Boole%27s_inequality)**
+- **[Holm-Bonferroni method](https://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method)**
