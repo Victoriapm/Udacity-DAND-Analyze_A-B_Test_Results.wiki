@@ -27,3 +27,11 @@ Since the Bonferroni method is too conservative when we expect correlation among
 - **[Closed testing procedure](https://en.wikipedia.org/wiki/Closed_testing_procedure)**
 - **[Boole-Bonferroni bound](https://en.wikipedia.org/wiki/Boole%27s_inequality)**
 - **[Holm-Bonferroni method](https://en.wikipedia.org/wiki/Holm%E2%80%93Bonferroni_method)**
+
+**Considerations in A/B Testing**
+* Novelty effect and change aversion when existing users first experience a change
+* Sufficient traffic and conversions to have significant and repeatable results
+* Best metric choice for making the ultimate decision (eg. measuring revenue vs. clicks)
+* Long enough run time for the experiment to account for changes in behavior based on time of day/week or seasonal events.
+* Practical significance of a conversion rate (the cost of launching a new feature vs. the gain from the increase in conversion)
+* Consistency among test subjects in the control and experiment group (imbalance in the population represented in each group can lead to situations like Simpson's Paradox)
